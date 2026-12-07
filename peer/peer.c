@@ -48,7 +48,7 @@
 #include <netinet/in.h>
 
 #include "../config/config.h"
-#include "../con/constraints.h"
+#include "../cons/constraints.h"
 #include "../crypto/crypto.h"
 #include "peer.h"
 
