@@ -1,5 +1,5 @@
 /*
- * con/constraints.h  –  Emes connection constraints
+ * cons/constraints.h  –  Emes connection constraints
  *
  * This module is the gatekeeper.  Every connection (inbound or
  * outbound) passes through here before it joins the connection table.

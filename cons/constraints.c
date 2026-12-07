@@ -1,5 +1,5 @@
 /*
- * con/constraints.c  –  connection rules enforcement
+ * cons/constraints.c  –  connection rules enforcement
  *
  * Networking analogy: think of this module as the firewall/ACL layer that
  * sits between the raw socket and the actual message handler.

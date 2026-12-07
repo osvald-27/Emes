@@ -21,7 +21,7 @@ CFLAGS  = -Wall -Wextra -O2 -pthread -std=c11
 LDFLAGS = -pthread
 
 SRCS = config/config.c       \
-       con/constraints.c     \
+       cons/constraints.c     \
        crypto/aes/aes.c      \
        crypto/rsa/rsa.c      \
        crypto/crypto.c       \
